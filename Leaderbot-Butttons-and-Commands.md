@@ -3,6 +3,7 @@ Welcome to the PGT_LeaderBot wiki!
 1️⃣ Leaderboard management:
 
 Button: Create 
+
 Command: /leaderboard-create
 
 Description: Creates and updates a leaderboard sheet in the specified sheet for a specific month by using current data. If spreadsheet_id is empty it will use the last created or updated sheet id. After creating the leaderboard, it will send the leaderboard to the discord channel as a message. If the leaderboard exists for a specified date, it updates the leaderboard.
@@ -11,6 +12,7 @@ Spreadsheet_id: (Optional) ID of the Google Sheet to store the leaderboard. If n
 Date: (Optional) Date in "YYYY-MM" format. If not provided, the current month will be used.
 
 Button: View Leaderboard
+
 Command: /leaderboard-view
 
 Description: Displays the leaderboard in the specified Discord Forum thread.
@@ -22,6 +24,7 @@ Date: (Optional) Date in "YYYY-MM" format. If not provided, the current month wi
 Button: Autopost controls
 
 Button: Start auto post
+
 Command: /leaderboard-start-auto-post
 
 Description: Automatically posts the leaderboard and updates the sheet with given id every day at a specified time.
@@ -31,6 +34,7 @@ Time: Time in "HH-MM" format.
 Spreadsheet_id: (Optional) ID of the Google Sheet. If not provided, the last created or updated sheet will be used. If not created or updated before, it will post a leader bot but will not update any sheet.
 
 Button: Stop auto post
+
 Command: /leaderboard-stop-auto-post
 
 Description: Stops the auto-post leaderboard task started for a specific date.
@@ -38,6 +42,7 @@ Usage: /leaderboard-stop-auto-post date: <YYYY-MM>
 Date: Date in "YYYY-MM" format for which the auto-post task should be stopped.
 
 Button: Monthly closure 
+
 Command:/leaderboard-closure-month
 
 Description: Opens a thread that includes the Leaderboard for the month. Gets the forum channel ID from the .env file and exports the user data that contributed in the given month as csv.
@@ -46,6 +51,7 @@ Date: (Optional) Date in "YYYY-MM" format. Default is now.
 Commit_filter:(Optional) Commit filter number to show only contributions greater than or equal to the specified number. The default is 10.
 
 Button: Monthly streaks
+
 Command: /get-monthly-streaks
 
 Description: Gets monthly streaks of users and creates thread to forum channel.
@@ -56,6 +62,7 @@ Date: (Optional) Date in "YYYY-MM" format. Default is now.
 2️⃣ User Management:
 
 Button: Get Monthly data
+
 Description: Exports all database of one user data to csv file.
 
 Button: Get all data
@@ -64,6 +71,7 @@ Command: /get-all-data-to-csv
 Description: Exports all database user data to csv file.
 
 Button: Get AI decisions
+
 Command: /get-ai-decisions-by-user
 
 Description: Exports AI decisions as CSV file for specific users between given dates.
@@ -76,6 +84,7 @@ Until: "YYYY-MM-DD" format until date.
 3️⃣ Api Management:
 
 Button: Run task
+
 Command: /run-task
 
 Description: Uses the Github Tracker Bot API /run-task endpoint.
@@ -85,6 +94,7 @@ Until: "YYYY-MM-DD" format until date.
 Note: It is okay to get An Error Occurred message after some time in the discord because the API request will take long time.
 
 Button: Run task for user
+
 Command: /run-task-for-user
 
 Description: Uses the Github Tracker Bot API /run-task-for-user endpoint.
@@ -95,6 +105,7 @@ Until: "YYYY-MM-DD" format until date.
 
 
 Button: Scheduler controls
+
 Command: /control-scheduler
 
 Description: Uses the Github Tracker Bot API /control-scheduler endpoint to control the scheduler (start/stop) with an optional interval.
@@ -105,6 +116,7 @@ Interval: Time interval to run scheduler.
 4️⃣ Sheet Management: 
 
 Button: Create sheet
+
 Command: /commits-sheet-create
 
 Description: Creates a Google Sheet with contributions data.
@@ -113,6 +125,7 @@ Spreadsheet_name: Name for the new Google Sheet.
 email_address: (Optional) Email address to share the spreadsheet with. If not provided, the default email from the configuration will be used.
 
 Button: Update sheet
+
 Command: /commits-sheet-update
 
 Description: Updates the Google Sheet with the latest contributions data in the Mongo DB.
@@ -120,6 +133,7 @@ Usage: /commits-sheet-update spreadsheet_id: <id>
 Spreadsheet_id: Copy and Paste ID of the Google Sheet to be updated.
 
 Button: Edit Sheet
+
 Command:/main-sheet-edit
 
 Description: Creates a modal to edit the Google Sheet which includes commits data from Discord.
